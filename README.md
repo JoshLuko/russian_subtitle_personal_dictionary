@@ -36,7 +36,7 @@ sudo apt install grim wlr-randr python3-pyqt5 python3-venv
 ```
 python3 -m venv --system-site-packages .venv
 .venv/bin/pip install -r requirements.txt
-./run.sh
+bash run.sh
 ```
 
 The OCR models (PaddleOCR PP-OCRv5 text detection and the East-Slavic
