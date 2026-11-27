@@ -1,0 +1,7 @@
+numpy
+opencv-python-headless
+onnxruntime
+rapidocr
+MNN
+pymorphy3
+pymorphy3-dicts-ru
